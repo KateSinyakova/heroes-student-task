@@ -1,0 +1,22 @@
+# Результаты компиляции и сборки
+/out/
+*.class
+
+# Личные настройки IntelliJ IDEA
+/.idea/workspace.xml
+/.idea/tasks.xml
+/.idea/shelf/
+/.idea/usage.statistics.xml
+
+# Неиспользуемый файл модуля
+/heroes_student_task.iml
+
+# Другие среды разработки
+.vscode/
+.classpath
+.project
+.settings/
+
+# Системные файлы
+.DS_Store
+Thumbs.db
